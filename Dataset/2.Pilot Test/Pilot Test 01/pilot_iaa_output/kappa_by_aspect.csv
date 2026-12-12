@@ -1,0 +1,10 @@
+﻿Aspect,Aspect Description,Reviews,Annotator 1 Marked,Annotator 2 Marked,Percentage Agreement,Cohen's Kappa
+PQ,Product Quality/Performance,120,76,55,76.67,0.643
+PV,Price/Value,120,29,36,94.17,0.856
+PK,Packaging,120,33,28,95.83,0.899
+DL,Delivery,120,30,31,95.83,0.895
+CS,Customer Service/Seller,120,15,16,99.17,0.964
+AU,Authenticity/Trust,120,22,23,92.5,0.769
+OO,Overall/Other,120,8,43,66.67,0.143
+None,No aspect-related opinion,120,0,0,100.0,
+Overall (pooled),All review-by-aspect decisions,120,213,232,88.69,0.731
