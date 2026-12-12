@@ -1,0 +1,40 @@
+{
+  "rows_in_file": 5294,
+  "fully_blank_rows_ignored": 0,
+  "empty_reviews_raw": 0,
+  "products_raw": 390,
+  "products_in_more_than_one_category": 3,
+  "reviews_with_pii_removed": 2,
+  "pii_by_type": {
+    "phone": 1,
+    "email": 1
+  },
+  "pii_manual_review_flags": 26,
+  "exact_duplicates_removed": 0,
+  "texts_shared_by_several_products": 84,
+  "cross_product_duplicates_removed": 0,
+  "manually_dropped": 0,
+  "near_duplicate_pairs_found": 4,
+  "empty_after_cleaning": 0,
+  "products_final": 390,
+  "sellers_final": 108,
+  "final_reviews": 5294,
+  "final_by_category": {
+    "beauty": 3103,
+    "electronic": 2191
+  },
+  "final_reviews_per_product": {
+    "min": 1,
+    "median": 10.5,
+    "max": 43
+  },
+  "chars_per_review_mean": 77.0,
+  "words_per_review_mean": 13.1,
+  "rough_script_profile_final": {
+    "Latin letters only": 3345,
+    "Sinhala letters only": 1005,
+    "Sinhala + Latin letters": 943,
+    "no letters (emoji / digits / symbols)": 1
+  },
+  "removed_by_reason": {}
+}
