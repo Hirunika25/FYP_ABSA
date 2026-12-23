@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-20T08:04:07",
+  "input_file": "final annotated_dataset.csv",
+  "input_sha256": "7dc7c9ab51756138d279f1a85e93c6834a53f0002948cb0261441564c126e2ab",
+  "reviews": 5224,
+  "label_columns": [
+    "PQ_POSITIVE",
+    "PQ_NEGATIVE",
+    "PQ_NEUTRAL",
+    "PV_POSITIVE",
+    "PV_NEGATIVE",
+    "PV_NEUTRAL",
+    "PK_POSITIVE",
+    "PK_NEGATIVE",
+    "PK_NEUTRAL",
+    "DL_POSITIVE",
+    "DL_NEGATIVE",
+    "DL_NEUTRAL",
+    "CS_POSITIVE",
+    "CS_NEGATIVE",
+    "CS_NEUTRAL",
+    "AU_POSITIVE",
+    "AU_NEGATIVE",
+    "AU_NEUTRAL",
+    "OO_POSITIVE",
+    "OO_NEGATIVE",
+    "OO_NEUTRAL"
+  ],
+  "label_cells_rewritten_to_standard_format": 5141,
+  "issues": {
+    "REVIEW": 822,
+    "WARNING": 6
+  }
+}
